@@ -1,0 +1,202 @@
+/* ==========================================================================
+   MomentCapture Design Tokens
+   Dark (default), Light, and High-Contrast themes + Accent & Grid presets
+   ========================================================================== */
+
+:root {
+  /* Brand & Accent Palette */
+  --mc-indigo: #6C63FF;
+  --mc-violet: #8B5CF6;
+  --mc-white: #FFFFFF;
+  --mc-soft-gray: #9CA3AF;
+  --mc-black: #07080D;
+
+  --accent-primary: #6C63FF;
+  --accent-secondary: #8B5CF6;
+  --accent-gradient: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  --accent-glow: 0 8px 28px rgba(108, 99, 255, 0.34);
+  --accent-soft: rgba(108, 99, 255, 0.16);
+  --accent-border: rgba(108, 99, 255, 0.42);
+
+  /* Semantic Colors */
+  --color-success: #22C55E;
+  --color-success-soft: rgba(34, 197, 94, 0.16);
+  --color-warning: #F59E0B;
+  --color-warning-soft: rgba(245, 158, 11, 0.16);
+  --color-danger: #EF4444;
+  --color-danger-soft: rgba(239, 68, 68, 0.16);
+  --color-info: #38BDF8;
+  --color-info-soft: rgba(56, 189, 248, 0.16);
+
+  /* Dark Theme (Default) */
+  --bg-canvas: #090B12;
+  --bg-ambient: radial-gradient(circle at 12% 10%, rgba(108, 99, 255, 0.16), transparent 42%),
+                radial-gradient(circle at 88% 18%, rgba(139, 92, 246, 0.14), transparent 38%),
+                radial-gradient(circle at 50% 95%, rgba(108, 99, 255, 0.08), transparent 45%);
+  --bg-surface: rgba(19, 23, 36, 0.78);
+  --bg-surface-elevated: rgba(27, 32, 49, 0.88);
+  --bg-surface-solid: #131724;
+  --bg-input: rgba(12, 15, 25, 0.75);
+  --bg-hover: rgba(255, 255, 255, 0.06);
+  --bg-active: rgba(108, 99, 255, 0.18);
+
+  --glass-bg: rgba(20, 24, 38, 0.68);
+  --glass-border: rgba(255, 255, 255, 0.10);
+  --glass-highlight: rgba(255, 255, 255, 0.06);
+  --glass-blur: blur(18px);
+
+  --text-primary: #F9FAFB;
+  --text-secondary: #C5CBD8;
+  --text-muted: #939BB0;
+  --text-on-accent: #FFFFFF;
+
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.56);
+
+  /* Typography */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Spacing & Layout */
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 78px;
+  --topbar-height: 68px;
+  --bottom-nav-height: 68px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Grid Density (updated by data-grid) */
+  --grid-min-col: 240px;
+  --grid-gap: 1.25rem;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 160ms;
+  --dur-base: 260ms;
+  --dur-slow: 420ms;
+
+  /* Z-index layers */
+  --z-shell: 20;
+  --z-topbar: 30;
+  --z-bottom-nav: 40;
+  --z-modal: 100;
+  --z-toast: 140;
+}
+
+/* Light Theme */
+[data-theme="light"] {
+  --bg-canvas: #F5F6FB;
+  --bg-ambient: radial-gradient(circle at 12% 10%, rgba(108, 99, 255, 0.12), transparent 45%),
+                radial-gradient(circle at 88% 15%, rgba(139, 92, 246, 0.11), transparent 40%);
+  --bg-surface: rgba(255, 255, 255, 0.84);
+  --bg-surface-elevated: rgba(255, 255, 255, 0.96);
+  --bg-surface-solid: #FFFFFF;
+  --bg-input: rgba(243, 244, 250, 0.92);
+  --bg-hover: rgba(17, 24, 39, 0.05);
+  --bg-active: rgba(108, 99, 255, 0.12);
+
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-border: rgba(17, 24, 39, 0.09);
+  --glass-highlight: rgba(255, 255, 255, 0.9);
+
+  --text-primary: #111827;
+  --text-secondary: #374151;
+  --text-muted: #5B6475;
+  --text-on-accent: #FFFFFF;
+
+  --border-subtle: rgba(17, 24, 39, 0.09);
+  --border-strong: rgba(17, 24, 39, 0.20);
+
+  --shadow-sm: 0 4px 14px rgba(17, 24, 39, 0.06);
+  --shadow-md: 0 12px 30px rgba(17, 24, 39, 0.09);
+  --shadow-lg: 0 24px 56px rgba(17, 24, 39, 0.14);
+}
+
+/* High-Contrast Accessible Theme (WCAG AAA friendly) */
+[data-theme="high-contrast"] {
+  --bg-canvas: #000000;
+  --bg-ambient: none;
+  --bg-surface: #0A0A0A;
+  --bg-surface-elevated: #141414;
+  --bg-surface-solid: #0A0A0A;
+  --bg-input: #000000;
+  --bg-hover: #1E1E2E;
+  --bg-active: #27235C;
+
+  --glass-bg: #0A0A0A;
+  --glass-border: #FFFFFF;
+  --glass-highlight: rgba(255, 255, 255, 0.15);
+  --glass-blur: none;
+
+  --accent-primary: #8C85FF;
+  --accent-secondary: #B197FC;
+  --accent-gradient: linear-gradient(135deg, #8C85FF 0%, #B197FC 100%);
+  --accent-soft: #1F1B52;
+  --accent-border: #FFFFFF;
+  --accent-glow: none;
+
+  --text-primary: #FFFFFF;
+  --text-secondary: #F3F4F6;
+  --text-muted: #D1D5DB;
+  --text-on-accent: #000000;
+
+  --border-subtle: #A1A1AA;
+  --border-strong: #FFFFFF;
+
+  --shadow-sm: none;
+  --shadow-md: 0 0 0 1px #FFFFFF;
+  --shadow-lg: 0 0 0 2px #FFFFFF;
+}
+
+/* Accent Variants */
+[data-accent="#8B5CF6"] {
+  --accent-primary: #8B5CF6;
+  --accent-secondary: #6C63FF;
+  --accent-soft: rgba(139, 92, 246, 0.18);
+  --accent-border: rgba(139, 92, 246, 0.45);
+}
+
+[data-accent="#3B82F6"] {
+  --accent-primary: #3B82F6;
+  --accent-secondary: #6C63FF;
+  --accent-soft: rgba(59, 130, 246, 0.18);
+  --accent-border: rgba(59, 130, 246, 0.45);
+}
+
+[data-accent="#EC4899"] {
+  --accent-primary: #EC4899;
+  --accent-secondary: #8B5CF6;
+  --accent-soft: rgba(236, 72, 153, 0.18);
+  --accent-border: rgba(236, 72, 153, 0.45);
+}
+
+[data-accent="#10B981"] {
+  --accent-primary: #10B981;
+  --accent-secondary: #3B82F6;
+  --accent-soft: rgba(16, 185, 129, 0.18);
+  --accent-border: rgba(16, 185, 129, 0.45);
+}
+
+/* Grid Density Variants */
+[data-grid="compact"] {
+  --grid-min-col: 185px;
+  --grid-gap: 0.85rem;
+}
+
+[data-grid="comfortable"] {
+  --grid-min-col: 240px;
+  --grid-gap: 1.25rem;
+}
+
+[data-grid="large"] {
+  --grid-min-col: 320px;
+  --grid-gap: 1.65rem;
+}
